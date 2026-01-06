@@ -1,0 +1,4 @@
+Ivanov Ivan 85
+Petrov Petro 60
+Sydorov Sydir 72
+Koval Anna 95
